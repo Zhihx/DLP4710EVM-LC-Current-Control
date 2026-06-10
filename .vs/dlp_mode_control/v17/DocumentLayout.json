@@ -1,0 +1,85 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\XU ZHIHAN\\source\\repos\\dlp_mode_control\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0B22B544-AD49-4AEB-BC66-32A4792E9A4E}|dlp_mode_control.vcxproj|C:\\Users\\XU ZHIHAN\\source\\repos\\dlp_mode_control\\dlp_mode_control.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{0B22B544-AD49-4AEB-BC66-32A4792E9A4E}|dlp_mode_control.vcxproj|solutionrelative:dlp_mode_control.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B22B544-AD49-4AEB-BC66-32A4792E9A4E}|dlp_mode_control.vcxproj|C:\\Users\\XU ZHIHAN\\source\\repos\\dlp_mode_control\\currents.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{0B22B544-AD49-4AEB-BC66-32A4792E9A4E}|dlp_mode_control.vcxproj|solutionrelative:currents.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B22B544-AD49-4AEB-BC66-32A4792E9A4E}|dlp_mode_control.vcxproj|C:\\Users\\XU ZHIHAN\\source\\repos\\dlp_mode_control\\includes\\dlpc_common.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{0B22B544-AD49-4AEB-BC66-32A4792E9A4E}|dlp_mode_control.vcxproj|solutionrelative:includes\\dlpc_common.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 507,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "dlpc_common.h",
+              "DocumentMoniker": "C:\\Users\\XU ZHIHAN\\source\\repos\\dlp_mode_control\\includes\\dlpc_common.h",
+              "RelativeDocumentMoniker": "includes\\dlpc_common.h",
+              "ToolTip": "C:\\Users\\XU ZHIHAN\\source\\repos\\dlp_mode_control\\includes\\dlpc_common.h",
+              "RelativeToolTip": "includes\\dlpc_common.h",
+              "ViewState": "AgIAAI0AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-06-05T09:26:36.494Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "currents.h",
+              "DocumentMoniker": "C:\\Users\\XU ZHIHAN\\source\\repos\\dlp_mode_control\\currents.h",
+              "RelativeDocumentMoniker": "currents.h",
+              "ToolTip": "C:\\Users\\XU ZHIHAN\\source\\repos\\dlp_mode_control\\currents.h",
+              "RelativeToolTip": "currents.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-02-26T02:28:30.45Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "dlp_mode_control.cpp",
+              "DocumentMoniker": "C:\\Users\\XU ZHIHAN\\source\\repos\\dlp_mode_control\\dlp_mode_control.cpp",
+              "RelativeDocumentMoniker": "dlp_mode_control.cpp",
+              "ToolTip": "C:\\Users\\XU ZHIHAN\\source\\repos\\dlp_mode_control\\dlp_mode_control.cpp",
+              "RelativeToolTip": "dlp_mode_control.cpp",
+              "ViewState": "AgIAAGkAAAAAAAAAAAAAAH8AAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-06-11T06:15:33.544Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedHeight": 127,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
